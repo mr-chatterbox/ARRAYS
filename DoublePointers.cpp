@@ -1,11 +1,11 @@
 #include<iostream>
 using namespace std;
 
-void update (int **p){
+void update (int**p){
 
-    p = p+ 1;
+   // p = p+ 1;
 
-    *p = *p + 1;
+    //*p = *p + 1;
 
     **p = **p + 1;
 }
